@@ -45,7 +45,7 @@ function App() {
 
     return () => clearTimeout(clearInterval);
   }, [searchTerm]);
-
+  console.log("productData", productData);
   return (
     <div>
       {productData?.length > 0 ? (
